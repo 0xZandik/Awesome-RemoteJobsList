@@ -80,6 +80,7 @@ Awesome Remote Jobs List
 - [4 Day Week](https://4dayweek.io) - Software jobs with a better work / life balance.
 - [Built In](https://builtin.com/jobs/remote) - US Remote Jobs.
 - [Web3Jobs](https://web3.career/remote-jobs) - Remote Web3 Jobs
+- [JobList.io](https://joblist.io/) - Remote jobs across industries plus 12 profession-specific job boards.
 
 ## Software
 - [Work From Home List](https://wfhlist.io) An Open List of Work From Home Software & Hardware tools.
